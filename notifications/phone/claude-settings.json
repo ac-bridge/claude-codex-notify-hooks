@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/ntfy.sh \"Claude Code\" \"Session finished\" \"default\"",
+            "async": true
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/ntfy.sh \"Claude Code\" \"Needs approval\" \"high\"",
+            "async": true
+          }
+        ]
+      }
+    ]
+  }
+}

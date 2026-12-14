@@ -1,0 +1,37 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'C:\\Users\\YOU\\.claude\\hooks\\notify.ps1' 'Claude Code' 'Finished'",
+            "async": true
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "permission_prompt",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'C:\\Users\\YOU\\.claude\\hooks\\notify.ps1' 'Claude Code' 'Needs permission'",
+            "async": true
+          }
+        ]
+      },
+      {
+        "matcher": "idle_prompt",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'C:\\Users\\YOU\\.claude\\hooks\\notify.ps1' 'Claude Code' 'Waiting for input'",
+            "async": true
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+# Starter ~/.codex/config.toml
+# Top-level keys MUST appear before any [table] header.
+approval_policy = "on-request"
+
+[tui]
+notifications = true
+notification_method = "auto"
+notification_condition = "unfocused"
+
+[features]
+hooks = true

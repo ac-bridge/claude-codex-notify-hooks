@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.codex/hooks/notify.sh \"Codex\" \"Finished\" \"normal\"",
+            "async": true
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.codex/hooks/notify.sh \"Codex\" \"Needs approval\" \"critical\"",
+            "async": true
+          }
+        ]
+      }
+    ]
+  }
+}

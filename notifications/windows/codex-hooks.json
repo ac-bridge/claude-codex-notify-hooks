@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "notify-send 'Codex' 'Finished' >/dev/null 2>&1",
+            "commandWindows": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'C:\\Users\\YOU\\.codex\\hooks\\notify.ps1' 'Codex' 'Finished'",
+            "async": true
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "notify-send -u critical 'Codex' 'Needs approval' >/dev/null 2>&1",
+            "commandWindows": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'C:\\Users\\YOU\\.codex\\hooks\\notify.ps1' 'Codex' 'Needs approval'",
+            "async": true
+          }
+        ]
+      }
+    ]
+  }
+}

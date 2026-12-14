@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.codex/hooks/ntfy.sh \"Codex\" \"Turn finished\" \"default\"",
+            "async": true
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.codex/hooks/ntfy.sh \"Codex\" \"Needs approval\" \"high\"",
+            "async": true
+          }
+        ]
+      }
+    ]
+  }
+}
